@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+type: software
+title: "Code and results of 'Spatial dynamic rainfall thresholds for landslide in the Aburrá Valley, Colombia'"
+authors:
+  - family-names: "Sánchez Patiño"
+    given-names: "Oscar Iván"
+    affiliation: "Universidad Nacional de Colombia, Medellín; SIATA, Área Metropolitana del Valle de Aburrá"
+  - family-names: "Aristizábal"
+    given-names: "Edier"
+    affiliation: "Universidad Nacional de Colombia, Medellín"
+repository-code: "https://github.com/oisanchezp/rainfall-thresholds-aburra"
+license: MIT
+version: "1.0.0"
+keywords:
+  - landslides
+  - rainfall thresholds
+  - early warning
+  - slope units
+  - Aburrá Valley
+preferred-citation:
+  type: article
+  title: "Spatial dynamic rainfall thresholds for landslide in the Aburrá Valley, Colombia"
+  authors:
+    - family-names: "Sanchez"
+      given-names: "Oscar"
+    - family-names: "Aristizábal"
+      given-names: "Edier"
+  journal: "EGUsphere [preprint]"
+  year: 2026
+  doi: "10.5194/egusphere-2026-6736"

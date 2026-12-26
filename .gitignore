@@ -1,0 +1,22 @@
+# Input data: they belong to SIATA, the DAGRD and GEOHAZARDS and must never be committed.
+data/*
+!data/README.md
+!data/natural_earth/
+!data/oni_diario_2010_2025.csv
+
+# Outputs that hold individual observations (records, slope units, gauges).
+results/montecarlo/*_mc_muestras.csv.gz
+results/montecarlo/holdout_events.csv
+results/montecarlo/check_RC2/
+results/montecarlo/*.txt
+results/maps/*
+!results/maps/validacion_eventos_contingencia.csv
+!results/maps/validacion_eventos_niveles.csv
+
+# Local configuration, logs and caches.
+config.local.json
+*.log
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/

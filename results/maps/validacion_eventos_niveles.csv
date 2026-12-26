@@ -1,0 +1,11 @@
+evento,nivel,desl_hora_reporte,desl_max_antes_reporte,su_desl_max,su_valle_max,pct_desl_hora_reporte,pct_desl_max_antes_reporte,pct_su_desl_max,pct_su_valle_max
+altavista,Not evaluated,97,97,47,16481,25.5,25.5,26.4,27.0
+altavista,Low,47,47,13,30941,12.4,12.4,7.3,50.7
+altavista,Medium,39,39,16,7082,10.3,10.3,9.0,11.6
+altavista,High,50,50,26,3132,13.2,13.2,14.6,5.1
+altavista,Very high,147,147,76,3437,38.7,38.7,42.7,5.6
+olivares,Not evaluated,24,24,15,15828,75.0,75.0,75.0,25.9
+olivares,Low,0,0,0,16394,0.0,0.0,0.0,26.8
+olivares,Medium,0,0,0,13542,0.0,0.0,0.0,22.2
+olivares,High,0,0,0,8368,0.0,0.0,0.0,13.7
+olivares,Very high,8,8,5,6941,25.0,25.0,25.0,11.4

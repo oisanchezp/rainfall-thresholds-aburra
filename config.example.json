@@ -1,0 +1,7 @@
+{
+  "PATH_SU_GPKG": "../data/su_todas_con_inventario.gpkg",
+  "PLUV_META": "../data/pluviometros_metadatos_20250506.csv",
+  "RUTA_SERIES": "../data/pluvios_horarios/",
+  "ONI_PATH": "../data/oni_diario_2010_2025.csv",
+  "OUT_DIR": "../results/montecarlo/"
+}

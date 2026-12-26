@@ -1,0 +1,13 @@
+land cover,slope,ENSO,LTR,STR for Medium,STR for High,STR for Very high
+Continuous urban fabric,32.0,El Niño,dry (P25),29.0,39.9,45.7
+Continuous urban fabric,32.0,El Niño,average (P50),23.9,34.1,39.9
+Continuous urban fabric,32.0,El Niño,wet (P75),18.9,29.7,35.5
+Forests,32.0,El Niño,dry (P25),58.7,69.6,75.4
+Forests,32.0,El Niño,average (P50),52.9,63.8,69.6
+Forests,32.0,El Niño,wet (P75),48.6,59.5,65.3
+Continuous urban fabric,32.0,La Niña,dry (P25),18.9,29.7,35.5
+Continuous urban fabric,32.0,La Niña,average (P50),13.8,23.9,29.7
+Continuous urban fabric,32.0,La Niña,wet (P75),9.4,19.6,25.4
+Forests,32.0,La Niña,dry (P25),48.6,59.5,65.3
+Forests,32.0,La Niña,average (P50),42.8,53.7,59.5
+Forests,32.0,La Niña,wet (P75),38.4,49.3,55.1
